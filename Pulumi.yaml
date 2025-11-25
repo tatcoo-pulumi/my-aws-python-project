@@ -1,0 +1,11 @@
+name: my-aws-python-project
+description: A getting started flow in pulumi new for python and aws
+runtime:
+  name: python
+  options:
+    toolchain: pip
+    virtualenv: venv
+config:
+  pulumi:tags:
+    value:
+      pulumi:template: aws-python
